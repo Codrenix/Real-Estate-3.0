@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premier Builders | Quality Construction Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .construction-font {
+            font-family: 'Roboto', sans-serif;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        .sticky-nav {
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.95);
+        }
+        .blue-gradient {
+            background: linear-gradient(135deg, #1e40af 0%, #1d4ed8 100%);
+        }
+        .safety-badge {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 sticky-nav transition-all duration-300 border-b border-gray-200">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center">
+                    <div class="text-2xl font-bold text-blue-800 construction-font flex items-center">
+                        <span class="text-3xl mr-2"></span>
+                        Premier Builders
+                    </div>
+                </div>
+                
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-blue-600 transition-colors font-medium">Home</a>
+                    <a href="#services" class="text-gray-700 hover:text-blue-600 transition-colors font-medium">Services</a>
+                    <a href="#projects" class="text-gray-700 hover:text-blue-600 transition-colors font-medium">Projects</a>
+                    <a href="#about" class="text-gray-700 hover:text-blue-600 transition-colors font-medium">About</a>
+                    <a href="#contact" class="text-gray-700 hover:text-blue-600 transition-colors font-medium">Contact</a>
+                </div>
+
+                <div class="flex items-center space-x-4">
+                    <a href="tel:+15551234567" class="hidden md:block text-blue-600 hover:text-blue-800 font-semibold">
+                        <i class="fas fa-phone mr-2"></i>(555) 123-4567
+                    </a>
+                    <button class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded-lg font-semibold transition-colors">
+                        Free Estimate
+                    </button>
+                    <button class="md:hidden text-gray-700">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-32 pb-20 md:pt-40 md:pb-28 bg-gradient-to-br from-blue-50 to-gray-100">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h1 class="text-4xl md:text-6xl font-bold text-gray-900 construction-font leading-tight mb-6">
+                        Building Your <span class="text-blue-600">Vision</span> with Excellence
+                    </h1>
+                    <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                        Premier construction services with over 25 years of experience. From residential to commercial projects, 
+                        we deliver quality craftsmanship, on-time completion, and exceptional customer service.
+                    </p>
+                    <div class="flex flex-wrap gap-4 mb-12">
+                        <button class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-lg font-semibold transition-colors shadow-lg">
+                            <i class="fas fa-calendar-check mr-2"></i>Schedule Consultation
+                        </button>
+                        <button class="border-2 border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white px-8 py-4 rounded-lg font-semibold transition-colors">
+                            <i class="fas fa-eye mr-2"></i>View Our Work
+                        </button>
+                    </div>
+                    <div class="flex items-center space-x-8">
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center mr-3">
+                                <i class="fas fa-award text-white"></i>
+                            </div>
+                            <span class="text-gray-700">Licensed & Insured</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center mr-3">
+                                <i class="fas fa-clock text-white"></i>
+                            </div>
+                            <span class="text-gray-700">On-Time Delivery</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center mr-3">
+                                <i class="fas fa-star text-white"></i>
+                            </div>
+                            <span class="text-gray-700">5-Star Rated</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <div class="relative rounded-2xl overflow-hidden shadow-2xl">
+                        <img src="https://images.adsttc.com/media/images/5da1/c148/3312/fd25/b100/00b1/medium_jpg/212.jpg?1570881855" alt="Modern construction site with heavy machinery and workers in safety gear" class="w-full h-auto" onerror="this.style.display='none'">
+                    </div>
+                    <div class="absolute -bottom-4 -left-4 w-20 h-20 bg-blue-600 rounded-full opacity-20"></div>
+                    <div class="absolute -top-4 -right-4 w-16 h-16 bg-orange-500 rounded-full opacity-20"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-3xl md:text-4xl font-bold text-blue-600">25+</div>
+                    <div class="text-gray-600 mt-2">Years Experience</div>
+                </div>
+                <div>
+                    <div class="text-3xl md:text-4xl font-bold text-blue-600">500+</div>
+                    <div class="text-gray-600 mt-2">Projects Completed</div>
+                </div>
+                <div>
+                    <div class="text-3xl md:text-4xl font-bold text-blue-600">98%</div>
+                    <div class="text-gray-600 mt-2">Client Satisfaction</div>
+                </div>
+                <div>
+                    <div class="text-3xl md:text-4xl font-bold text-blue-600">24/7</div>
+                    <div class="text-gray-600 mt-2">Emergency Service</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 construction-font">Our Construction Services</h2>
+                <p class="text-gray-600 mt-4 max-w-2xl mx-auto">
+                    Comprehensive construction solutions for residential and commercial clients
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl p-6 project-card transition-all duration-300">
+                    <div class="w-16 h-16 bg-blue-600 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-home text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-4">Residential Construction</h3>
+                    <p class="text-gray-600 mb-4">Custom home building, renovations, and additions with attention to detail and quality craftsmanship.</p>
+                    <ul class="space-y-2">
+                        <li class="text-gray-600 text-sm flex items-center">
+                            <i class="fas fa-check text-blue-600 mr-2"></i> Custom Home Building
+                        </li>
+                        <li class="text-gray-600 text-sm flex items-center">
+                            <i class="fas fa-check text-blue-600 mr-2"></i> Home Additions
+                        </li>
+                        <li class="text-gray-600 text-sm flex items-center">
+                            <i class="fas fa-check text-blue-600 mr-2"></i> Renovations
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 project-card transition-all duration-300">
+                    <div class="w-16 h-16 bg-blue-600 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-building text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-4">Commercial Construction</h3>
+                    <p class="text-gray-600 mb-4">Office buildings, retail spaces, and commercial facilities built to meet your business needs.</p>
+                    <ul class="space-y-2">
+                        <li class="text-gray-600 text-sm flex items-center">
+                            <i class="fas fa-check text-blue-600 mr-2"></i> Office Buildings
+                        </li>
+                        <li class="text-gray-600 text-sm flex items-center">
+                            <i class="fas fa-check text-blue-600 mr-2"></i> Retail Spaces
+                        </li>
+                        <li class="text-gray-600 text-sm flex items-center">
+                            <i class="fas fa-check text-blue-600 mr-2"></i> Commercial Renovations
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 project-card transition-all duration-300">
+                    <div class="w-16 h-16 bg-blue-600 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-tools text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-4">Remodeling Services</h3>
+                    <p class="text-gray-600 mb-4">Transform your space with our expert remodeling services for kitchens, bathrooms, and more.</p>
+                    <ul class="space-y-2">
+                        <li class="text-gray-600 text-sm flex items-center">
+                            <i class="fas fa-check text-blue-600 mr-2"></i> Kitchen Remodeling
+                        </li>
+                        <li class="text-gray-600 text-sm flex items-center">
+                            <i class="fas fa-check text-blue-600 mr-2"></i> Bathroom Remodeling
+                        </li>
+                        <li class="text-gray-600 text-sm flex items-center">
+                            <i class="fas fa-check text-blue-600 mr-2"></i> Basement Finishing
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 project-card transition-all duration-300">
+                    <div class="w-16 h-16 bg-blue-600 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-trowel text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-4">General Contracting</h3>
+                    <p class="text-gray-600 mb-4">Full-service general contracting with project management and coordination of all trades.</p>
+                    <ul class="space-y-2">
+                        <li class="text-gray-600 text-sm flex items-center">
+                            <i class="fas fa-check text-blue-600 mr-2"></i> Project Management
+                        </li>
+                        <li class="text-gray-600 text-sm flex items-center">
+                            <i class="fas fa-check text-blue-600 mr-2"></i> Subcontractor Coordination
+                        </li>
+                        <li class="text-gray-600 text-sm flex items-center">
+                            <i class="fas fa-check text-blue-600 mr-2"></i> Quality Control
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 project-card transition-all duration-300">
+                    <div class="w-16 h-16 bg-blue-600 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-hard-hat text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-4">Commercial Buildouts</h3>
+                    <p class="text-gray-600 mb-4">Custom commercial space buildouts tailored to your specific business requirements.</p>
+                    <ul class="space-y-2">
+                        <li class="text-gray-600 text-sm flex items-center">
+                            <i class="fas fa-check text-blue-600 mr-2"></i> Office Buildouts
+                        </li>
+                        <li class="text-gray-600 text-sm flex items-center">
+                            <i class="fas fa-check text-blue-600 mr-2"></i> Retail Buildouts
+                        </li>
+                        <li class="text-gray-600 text-sm flex items-center">
+                            <i class="fas fa-check text-blue-600 mr-2"></i> Medical Facilities
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 project-card transition-all duration-300">
+                    <div class="w-16 h-16 bg-blue-600 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-exclamation-triangle text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-4">Emergency Repairs</h3>
+                    <p class="text-gray-600 mb-4">24/7 emergency repair services for urgent construction and maintenance needs.</p>
+                    <ul class="space-y-2">
+                        <li class="text-gray-600 text-sm flex items-center">
+                            <i class="fas fa-check text-blue-600 mr-2"></i> Storm Damage
+                        </li>
+                        <li class="text-gray-600 text-sm flex items-center">
+                            <i class="fas fa-check text-blue-600 mr-2"></i> Structural Repairs
+                        </li>
+                        <li class="text-gray-600 text-sm flex items-center">
+                            <i class="fas fa-check text-blue-600 mr-2"></i> Emergency Board-ups
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Safety Section -->
+    <section class="py-20 bg-blue-600 text-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold construction-font">Safety First, Always</h2>
+                <p class="text-blue-100 mt-4">Our commitment to safety ensures every project is completed without incident</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-hard-hat text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">OSHA Compliant</h3>
+                    <p class="text-blue-100">Full compliance with all OSHA safety standards and regulations</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-heartbeat text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Zero Incidents</h3>
+                    <p class="text-blue-100">Years of operation with zero lost-time accidents on our projects</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-graduation-cap text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Certified Team</h3>
+                    <p class="text-blue-100">All team members are safety certified and regularly trained</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 construction-font">Featured Projects</h2>
+                <p class="text-gray-600 mt-4">A showcase of our recent construction achievements</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="group project-card rounded-xl overflow-hidden">
+                    <img src="https://www.constructionweekonline.com/cloud/2022/04/18/Luxury-villa-in-Dubai.jpeg" alt="Modern luxury home construction with contemporary architecture and clean lines" class="w-full h-64 object-cover" onerror="this.style.display='none'">
+                    <div class="p-6 bg-white">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Luxury Residence</h3>
+                        <p class="text-gray-600 text-sm mb-4">Custom 5,000 sq ft modern home with premium finishes</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-blue-600 font-semibold">Completed: 2023</span>
+                            <span class="text-gray-500">Residential</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group project-card rounded-xl overflow-hidden">
+                    <img src="https://images.adsttc.com/media/images/5177/023b/b3fc/4b36/6900/0008/medium_jpg/7697e_peoplegroup_20130211_2.jpg?1366753849" alt="Office building renovation with modern glass facade and contemporary design" class="w-full h-64 object-cover" onerror="this.style.display='none'">
+                    <div class="p-6 bg-white">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Office Complex</h3>
+                        <p class="text-gray-600 text-sm mb-4">Commercial office building renovation and expansion</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-blue-600 font-semibold">Completed: 2023</span>
+                            <span class="text-gray-500">Commercial</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group project-card rounded-xl overflow-hidden">
+                    <img src="https://yelparticles.wpengine.com/wp-content/uploads/2021/05/budget-kitchen-appliances-finesse-remod-and-consulting.jpg" alt="Kitchen remodeling project with modern cabinets, island, and high-end appliances" class="w-full h-64 object-cover" onerror="this.style.display='none'">
+                    <div class="p-6 bg-white">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Kitchen Remodel</h3>
+                        <p class="text-gray-600 text-sm mb-4">Complete kitchen transformation with custom cabinetry</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-blue-600 font-semibold">Completed: 2023</span>
+                            <span class="text-gray-500">Residential</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <button class="border-2 border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white px-8 py-4 rounded-lg font-semibold transition-colors">
+                    View Full Portfolio
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 construction-font">Client Testimonials</h2>
+                <p class="text-gray-600 mt-4">Hear what our clients have to say about our work</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl">
+                    <div class="text-yellow-400 mb-4">★★★★★</div>
+                    <p class="text-gray-600 italic mb-6">"Premier Builders exceeded our expectations. Their attention to detail and commitment to quality is unmatched in the industry."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-blue-600 rounded-full mr-4 flex items-center justify-center">
+                            <span class="text-white font-semibold">JD</span>
+                        </div>
+                        <div>
+                            <div class="font-semibold text-gray-800">John Davis</div>
+                            <div class="text-gray-500 text-sm">Homeowner</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl">
+                    <div class="text-yellow-400 mb-4">★★★★★</div>
+                    <p class="text-gray-600 italic mb-6">"The commercial buildout was completed on time and under budget. Their team was professional and easy to work with."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-blue-600 rounded-full mr-4 flex items-center justify-center">
+                            <span class="text-white font-semibold">SR</span>
+                        </div>
+                        <div>
+                            <div class="font-semibold text-gray-800">Sarah Johnson</div>
+                            <div class="text-gray-500 text-sm">Business Owner</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl">
+                    <div class="text-yellow-400 mb-4">★★★★★</div>
+                    <p class="text-gray-600 italic mb-6">"From design to completion, the process was seamless. The quality of workmanship is exceptional and the team was always responsive."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-blue-600 rounded-full mr-4 flex items-center justify-center">
+                            <span class="text-white font-semibold">MR</span>
+                        </div>
+                        <div>
+                            <div class="font-semibold text-gray-800">Mike Robertson</div>
+                            <div class="text-gray-500 text-sm">Property Developer</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 construction-font mb-6">About Premier Builders</h2>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        With over 25 years of experience in the construction industry, Premier Builders has established 
+                        itself as a leader in quality construction services. Our commitment to excellence, safety, and 
+                        customer satisfaction sets us apart from the competition.
+                    </p>
+                    <p class="text-gray-600 mb-8 leading-relaxed">
+                        We take pride in our skilled team of craftsmen, project managers, and support staff who work 
+                        together to deliver exceptional results on every project, no matter the size or complexity.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-6 mb-8">
+                        <div class="flex items-center">
+                            <div class="w-6 h-6 bg-blue-600 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-check text-white text-xs"></i>
+                            </div>
+                            <span class="text-gray-700">Fully Licensed & Insured</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-6 h-6 bg-blue-600 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-check text-white text-xs"></i>
+                            </div>
+                            <span class="text-gray-700">Bonded Contractor</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-6 h-6 bg-blue-600 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-check text-white text-xs"></i>
+                            </div>
+                            <span class="text-gray-700">Local & Family Owned</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-6 h-6 bg-blue-600 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-check text-white text-xs"></i>
+                            </div>
+                            <span class="text-gray-700">Sustainable Practices</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <div class="rounded-2xl overflow-hidden">
+                        <img src="https://www.buildingplanner.in/images/ready-plans/34W1003.jpg" alt="Construction team standing proudly in front of completed building project" class="w-full h-auto" onerror="this.style.display='none'">
+                    </div>
+                    <div class="absolute -bottom-4 -left-4 w-20 h-20 bg-blue-600 rounded-full opacity-20"></div>
+                    <div class="absolute -top-4 -right-4 w-16 h-16 bg-orange-500 rounded-full opacity-20"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 blue-gradient">
+        <div class="container mx-auto px-6">
+            <div class="text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-white construction-font mb-6">
+                    Ready to Start Your Project?
+                </h2>
+                <p class="text-blue-100 mb-8 text-xl max-w-2xl mx-auto">
+                    Get a free consultation and estimate for your construction project. Let's build something amazing together.
+                </p>
+                
+                <div class="bg-white rounded-2xl p-8 shadow-2xl max-w-2xl mx-auto">
+                    <form id="consultationForm" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-gray-700 font-medium mb-2">Your Name</label>
+                                <input type="text" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent">
+                            </div>
+                            <div>
+                                <label class="block text-gray-700 font-medium mb-2">Email Address</label>
+                                <input type="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Phone Number</label>
+                            <input type="tel" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Project Type</label>
+                            <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent">
+                                <option value="">Select Project Type</option>
+                                <option value="residential">Residential Construction</option>
+                                <option value="commercial">Commercial Construction</option>
+                                <option value="remodeling">Remodeling</option>
+                                <option value="emergency">Emergency Repairs</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Project Details</label>
+                            <textarea rows="4" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent" placeholder="Tell us about your project..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white py-4 rounded-lg font-semibold transition-colors">
+                            Get Free Estimate
+                        </button>
+                    </form>
+
+                    <div class="mt-8 pt-8 border-t border-gray-200">
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+                            <div>
+                                <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                                    <i class="fas fa-phone text-blue-600"></i>
+                                </div>
+                                <h4 class="font-semibold text-gray-800">Phone</h4>
+                                <p class="text-gray-600">+1 (555) 123-4567</p>
+                            </div>
+                            <div>
+                                <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                                    <i class="fas fa-envelope text-blue-600"></i>
+                                </div>
+                                <h4 class="font-semibold text-gray-800">Email</h4>
+                                <p class="text-gray-600">info@premierbuilders.com</p>
+                            </div>
+                            <div>
+                                <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                                    <i class="fas fa-clock text-blue-600"></i>
+                                </div>
+                                <h4 class="font-semibold text-gray-800">Hours</h4>
+                                <p class="text-gray-600">Mon-Fri: 8AM-6PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="text-2xl font-bold construction-font mb-4 flex items-center">
+                        <span class="text-blue-500 mr-2">🏗️</span>
+                        Premier Builders
+                    </div>
+                    <p class="text-gray-400">Quality construction services with excellence, integrity, and commitment to customer satisfaction since 1998.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-blue-400 transition-colors">Home</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-blue-400 transition-colors">Services</a></li>
+                        <li><a href="#projects" class="text-gray-400 hover:text-blue-400 transition-colors">Projects</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-blue-400 transition-colors">About</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-blue-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-blue-400 transition-colors">Residential Construction</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-blue-400 transition-colors">Commercial Construction</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-blue-400 transition-colors">Remodeling Services</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-blue-400 transition-colors">Emergency Repairs</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Contact Info</h4>
+                    <ul class="space-y-2">
+                        <li class="text-gray-400">123 Construction Ave</li>
+                        <li class="text-gray-400">Buildersville, NY 12345</li>
+                        <li class="text-gray-400">+1 (555) 123-4567</li>
+                        <li class="text-gray-400">info@premierbuilders.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Premier Builders. All rights reserved. | Licensed • Bonded • Insured</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Form handling
+        document.getElementById('consultationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = new FormData(this);
+            const name = formData.get('name');
+            const email = formData.get('email');
+            
+            // Simple validation
+            if (!name || !email) {
+                showNotification('Please fill in all required fields', 'error');
+                return;
+            }
+            
+            // Simulate form submission
+            showNotification('Thank you for your inquiry! We\'ll contact you within 24 hours.');
+            this.reset();
+        });
+
+        // Notification function
+        function showNotification(message, type = 'success') {
+            const notification = document.createElement('div');
+            notification.className = `fixed top-4 right-4 px-6 py-3 rounded-lg shadow-lg z-50 ${
+                type === 'success' ? 'bg-green-600 text-white' : 'bg-red-600 text-white'
+            }`;
+            notification.textContent = message;
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.remove();
+            }, 3000);
+        }
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Sticky navigation
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('sticky-nav');
+            } else {
+                nav.classList.remove('sticky-nav');
+            }
+        });
+    </script>
+</body>
+</html>
